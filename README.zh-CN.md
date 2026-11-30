@@ -61,9 +61,11 @@ FC 地理富化函数（每小时）→ 查 DB-IP → 回写国家/城市/经纬
 | `supabase/migrations/` | 数据库迁移（0001–0021） |
 | `scripts/` | 构建 / 部署 / i18n / 运维脚本 |
 | `shlink-web-client/` | **vendored 上游** shlink-web-client v4.9.0（MIT），含我们的中文化改动 |
-| `docs/` | 运维、设计、验收文档 |
+| `docs/` | 运维、设计、验收文档；[docs/user-guide.md](docs/user-guide.md) 是控制台使用手册 |
 
 ## 快速开始
+
+> 📖 **控制台使用手册（含界面截图）**：[docs/user-guide.md](docs/user-guide.md) —— 建链、看统计、标签/域名/跳转规则怎么用，以及已知限制。
 
 1. 在你的部署上生成 API 密钥（明文只打印一次，库里只存 sha256）：
 

@@ -61,9 +61,11 @@ The split is deliberate: redirect is a hot path that must answer in milliseconds
 | `supabase/migrations/` | Database migrations (0001–0021) |
 | `scripts/` | Build / deploy / i18n / ops scripts |
 | `shlink-web-client/` | Vendored upstream shlink-web-client v4.9.0 (MIT), including our zh-CN i18n changes |
-| `docs/` | Runbook, design and verification notes |
+| `docs/` | Runbook, design and verification notes; [`docs/user-guide.md`](docs/user-guide.md) is the console user guide |
 
 ## Quick start
+
+> 📖 **Console user guide (Chinese, with screenshots)**: [docs/user-guide.md](docs/user-guide.md) — how to create short links, read visit stats, manage tags/domains/redirect rules, and the known limitations.
 
 1. Generate an API key on your deployment (plaintext printed once; only its sha256 is stored):
 
