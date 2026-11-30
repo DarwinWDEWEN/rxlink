@@ -32,7 +32,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 打开控制台，首页会提示你「添加服务器」。
 
-![欢迎页](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/01-welcome.png)
+![欢迎页](user-guide/assets/01-welcome.png)
 
 点「添加服务器」，填三项：
 
@@ -42,7 +42,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 | URL | `https://<你的 Supabase 项目>/functions/v1/compat` | 兼容层入口，**不要带 `/rest/v3`**，控制台会自己拼 |
 | API 密钥 | 第 1 步打印的 `rxl_…` 明文 | 等同于密码，泄漏后请重新生成 |
 
-![添加服务器](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/02-add-server.png)
+![添加服务器](user-guide/assets/02-add-server.png)
 
 保存后控制台会立刻握手（读 `/rest/v3/health`），页脚显示 `服务器：v5.1.0` 即表示连接成功。
 
@@ -53,7 +53,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 左侧「创建短链」，填入长链接即可；短码留空则自动生成。
 
-![创建短链](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/05-create-short-url.png)
+![创建短链](user-guide/assets/05-create-short-url.png)
 
 保存后会立刻出现在「短链列表」里，格式是 `https://<短链域名>/<短码>`。
 
@@ -61,13 +61,13 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 访问过短链之后，「访问统计」里就能看到时间曲线、地区、浏览器与操作系统分布，逐条明细也可以导出 CSV。
 
-![短链访问统计](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/09-short-url-visits.png)
+![短链访问统计](user-guide/assets/09-short-url-visits.png)
 
 ---
 
 ## 二、界面总览
 
-![概览](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/03-overview.png)
+![概览](user-guide/assets/03-overview.png)
 
 控制台是 [shlink-web-client](https://github.com/shlinkio/shlink-web-client) v4.9.0 的官方前端（vendored 后做了中文化与品牌替换）。选好服务器后，左侧固定四个主入口：
 
@@ -87,7 +87,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.1 短链列表
 
-![短链列表](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/04-short-url-list.png)
+![短链列表](user-guide/assets/04-short-url-list.png)
 
 每一行是一条短链，列依次是：创建时间、短链（可一键复制）、标题 / 长链接、标签、访问量、状态。
 
@@ -108,7 +108,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.2 编辑短链
 
-![编辑短链](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/08-edit-short-url.png)
+![编辑短链](user-guide/assets/08-edit-short-url.png)
 
 可编辑项与创建时一致：长链接、标题、自定义短码、标签、有效期（起止时间）、最多访问次数、是否转发查询参数、是否允许搜索引擎抓取。
 
@@ -117,7 +117,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.3 访问统计（单条短链）
 
-![访问统计](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/09-short-url-visits.png)
+![访问统计](user-guide/assets/09-short-url-visits.png)
 
 页面顶部是这条短链的访问总数、创建时间与标题，下方有四个视图：
 
@@ -134,7 +134,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.4 孤儿访问
 
-![孤儿访问](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/12-orphan-visits.png)
+![孤儿访问](user-guide/assets/12-orphan-visits.png)
 
 「孤儿访问」指**没有命中任何短链**的访问，分三类：
 
@@ -148,13 +148,13 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.5 全部访问明细
 
-![非孤儿访问](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/11-non-orphan-visits.png)
+![非孤儿访问](user-guide/assets/11-non-orphan-visits.png)
 
 所有命中短链的访问都在这里，视图与短链访问统计一致（按时间 / 按上下文 / 按位置 / 列表）。区别是这里能看到**全部短链**的流量，适合排查整体流量结构。
 
 ### 3.6 对比访问
 
-![对比访问](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/13-compare-visits.png)
+![对比访问](user-guide/assets/13-compare-visits.png)
 
 把多条短链放在同一张图里比较。在短链列表里对每条短链点「对比访问」把它们加入对比集合（最多 5 条），
 点顶部的「对比（N/5）」进入本页。
@@ -162,17 +162,17 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 同一批短链之间还能按**标签**（`/tag/<标签>/visits`）和**域名**（`/domain/<域名>/visits`）维度看访问明细，
 适合回答「这次活动带来的流量在哪个渠道涨得最多」这类问题。
 
-![标签访问](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/14-tag-visits.png)
+![标签访问](user-guide/assets/14-tag-visits.png)
 
 按标签聚合的访问明细：这里看的是「活动」这个标签下所有短链（`summer-promo`、`black-friday`、`limited-dl`）的访问。
 
-![域名访问](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/15-domain-visits.png)
+![域名访问](user-guide/assets/15-domain-visits.png)
 
 按域名聚合的访问明细：这里看的是 `go.example.com` 这个域名下所有短链的访问。
 
 ### 3.7 跳转规则
 
-![跳转规则](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/10-redirect-rules.png)
+![跳转规则](user-guide/assets/10-redirect-rules.png)
 
 跳转规则让同一条短链**按条件跳到不同目标**，支持 11 种条件类型：设备、浏览器、语言、查询参数、IP 归属地、地理位置、日期等，可叠加判断、设置优先级。
 
@@ -180,20 +180,20 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.8 二维码
 
-![二维码](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/19-qr-code.png)
+![二维码](user-guide/assets/19-qr-code.png)
 
 在短链列表的行尾菜单里点「二维码」，可实时调整尺寸、边距、纠错级别、前景/背景色，加 logo，然后下载 PNG/SVG。适合放进海报、展架、物料。
 
 ### 3.9 标签
 
-![管理标签](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/06-manage-tags.png)
+![管理标签](user-guide/assets/06-manage-tags.png)
 
 标签是给短链分组用的，可新建、改名、删除，列表里能看到每个标签下的短链数与访问量。
 点标签可进入该标签下的短链与访问明细（`/tag/<标签>/visits`）。
 
 ### 3.10 域名
 
-![管理域名](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/07-manage-domains.png)
+![管理域名](user-guide/assets/07-manage-domains.png)
 
 域名列表展示每个已接入的短链域名及其三类兜底跳转规则：
 
@@ -205,7 +205,7 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.11 设置
 
-![设置](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/16-settings.png)
+![设置](user-guide/assets/16-settings.png)
 
 设置分五个标签页：**常规**（深色主题、实时更新）、**短链**（列表默认排序、短码长度等）、**访问**、**标签**、**二维码**（默认尺寸与配色）。
 
@@ -213,13 +213,13 @@ bash scripts/new-api-key.sh <名称>          # 可选过期时间：--expires-a
 
 ### 3.12 服务器管理
 
-![管理服务器](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/17-manage-servers.png)
+![管理服务器](user-guide/assets/17-manage-servers.png)
 
 右上角「服务器」菜单可以管理多个实例：新增、编辑、删除、切换当前实例，还能把配置导出/导入为文件，方便在多台设备间同步。
 
 ### 3.13 找不到页面时
 
-![404](https://gcore.jsdelivr.net/gh/DarwinWDEWEN/rxlink@main/docs/user-guide/assets/18-not-found.png)
+![404](user-guide/assets/18-not-found.png)
 
 访问不存在的路径会回到首页——这是控制台的默认行为，不是故障。
 
